@@ -1,0 +1,2648 @@
+[
+  {
+    "id": 1,
+    "name": "Acadia Logs",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 2,
+    "name": "Acuity Potion",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 3,
+    "name": "Adamantite Arrow Tips",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 4,
+    "name": "Adamantite Axe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 5,
+    "name": "Adamantite Bar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 6,
+    "name": "Adamantite Body",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 7,
+    "name": "Adamantite Boots",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 8,
+    "name": "Adamantite Cape",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 9,
+    "name": "Adamantite Gloves",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 10,
+    "name": "Adamantite Helm",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 11,
+    "name": "Adamantite Lens",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 12,
+    "name": "Adamantite Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 13,
+    "name": "Adamantite Pickaxe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 14,
+    "name": "Adamantite Rod",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 15,
+    "name": "Adamantite Scimitar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 16,
+    "name": "Adamantite Shield",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 17,
+    "name": "Adamantite Sword",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 18,
+    "name": "Aeronite Axe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 19,
+    "name": "Aeronite Bar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 20,
+    "name": "Aeronite Body",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 21,
+    "name": "Aeronite Boots",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 22,
+    "name": "Aeronite Dagger",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 23,
+    "name": "Aeronite Gloves",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 24,
+    "name": "Aeronite Helm",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 25,
+    "name": "Aeronite Lens",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 26,
+    "name": "Aeronite Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 27,
+    "name": "Aeronite Pickaxe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 28,
+    "name": "Aeronite Rod",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 29,
+    "name": "Aeronite Scimitar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 30,
+    "name": "Aeronite Shield",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 31,
+    "name": "Aeronite Sword",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 32,
+    "name": "Aether Core",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 33,
+    "name": "Amethyst Glowstalk",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 34,
+    "name": "Ancient Pick",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 35,
+    "name": "Apple",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 36,
+    "name": "Arrow Shafts",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 37,
+    "name": "Artisan Potion",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 38,
+    "name": "Ashes",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 39,
+    "name": "Banana",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 40,
+    "name": "Banana Peel",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 41,
+    "name": "Bird Skull",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 42,
+    "name": "Blaze Potion",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 43,
+    "name": "Blessed Azure Pot",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 44,
+    "name": "Bloobberries",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 45,
+    "name": "Bloodmoss",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 46,
+    "name": "Bloodmoss Bottle (unf)",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 47,
+    "name": "Blue Wizard Robe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 48,
+    "name": "Bluelume Spore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 49,
+    "name": "Bone Key",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 50,
+    "name": "Bones",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 51,
+    "name": "Botanist Potion",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 52,
+    "name": "Bottle",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 53,
+    "name": "Bottle Of Water",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 54,
+    "name": "Bowl",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 55,
+    "name": "Bowstring",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 56,
+    "name": "Bread Roll",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 57,
+    "name": "Bronze Arrows",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 58,
+    "name": "Bronze Axe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 59,
+    "name": "Bronze Bar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 60,
+    "name": "Bronze Body",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 61,
+    "name": "Bronze Boots",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 62,
+    "name": "Bronze Dagger",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 63,
+    "name": "Bronze Gloves",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 64,
+    "name": "Bronze Helm",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 65,
+    "name": "Bronze Lens",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 66,
+    "name": "Bronze Pickaxe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 67,
+    "name": "Bronze Rod",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 68,
+    "name": "Bronze Scimitar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 69,
+    "name": "Bronze Shield",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 70,
+    "name": "Burnt Catfish",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 71,
+    "name": "Burnt Clownfish",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 72,
+    "name": "Burnt Crayfish",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 73,
+    "name": "Burnt Herring",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 74,
+    "name": "Burnt Lobster",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 75,
+    "name": "Burnt Mackerel",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 76,
+    "name": "Burnt Salmon",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 77,
+    "name": "Burnt Stingray",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 78,
+    "name": "Burnt Sunfish",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 79,
+    "name": "Burnt Trout",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 80,
+    "name": "Cake Batter",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 81,
+    "name": "Catfish",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 82,
+    "name": "Cerulium Axe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 83,
+    "name": "Cerulium Bar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 84,
+    "name": "Cerulium Body",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 85,
+    "name": "Cerulium Boots",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 86,
+    "name": "Cerulium Cape",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 87,
+    "name": "Cerulium Dagger",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 88,
+    "name": "Cerulium Gloves",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 89,
+    "name": "Cerulium Helm",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 90,
+    "name": "Cerulium Lens",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 91,
+    "name": "Cerulium Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 92,
+    "name": "Cerulium Pickaxe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 93,
+    "name": "Cerulium Rod",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 94,
+    "name": "Cerulium Scimitar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 95,
+    "name": "Cerulium Shield",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 96,
+    "name": "Cerulium Sword",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 97,
+    "name": "Chick Soul",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 98,
+    "name": "Clay",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 99,
+    "name": "Clownfish",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 100,
+    "name": "Coal Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 101,
+    "name": "Cobalt Trophy",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 102,
+    "name": "Common Swiftness Potion",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 103,
+    "name": "Cookie",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 104,
+    "name": "Copper Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 105,
+    "name": "Corrupted Key",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 106,
+    "name": "Corrupted Leather",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 107,
+    "name": "Cotton",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 108,
+    "name": "Crayfish",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 109,
+    "name": "Croissant",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 110,
+    "name": "Crushed Gem",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 111,
+    "name": "Decanter",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 112,
+    "name": "Decanter Of Water",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 113,
+    "name": "Diamond",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 114,
+    "name": "Diamond Ring",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 115,
+    "name": "Divine Infused Pot",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 116,
+    "name": "Donut",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 117,
+    "name": "Ebonhide",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 118,
+    "name": "Egg",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 119,
+    "name": "Ember Core",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 120,
+    "name": "Emberplume",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 121,
+    "name": "Emberplume Bottle (unf)",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 122,
+    "name": "Emberplume Flask (unf)",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 123,
+    "name": "Emerald",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 124,
+    "name": "Emerald Glory",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 125,
+    "name": "Emerald Leather",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 126,
+    "name": "Emerald Necklace",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 127,
+    "name": "Emerald Ring",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 128,
+    "name": "Entropic Leather",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 129,
+    "name": "Eucalyptus Logs",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 130,
+    "name": "Feathers",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 131,
+    "name": "Fish Bones",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 132,
+    "name": "Fishing Trophy",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 133,
+    "name": "Flask",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 134,
+    "name": "Flask Of Water",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 135,
+    "name": "Flourishing Potion",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 136,
+    "name": "Fortitude Potion",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 137,
+    "name": "Galeforce Boots",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 138,
+    "name": "Gatherer Potion",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 139,
+    "name": "Goat Skull",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 140,
+    "name": "Goblin Key",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 141,
+    "name": "Gold Bar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 142,
+    "name": "Gold Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 143,
+    "name": "Golden Apple",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 144,
+    "name": "Golden Axe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 145,
+    "name": "Golden Clover",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 146,
+    "name": "Golden Cookie",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 147,
+    "name": "Golden Hook",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 148,
+    "name": "Golden Lens",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 149,
+    "name": "Golden Log",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 150,
+    "name": "Golden Pickaxe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 151,
+    "name": "Golden Ticket",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 152,
+    "name": "Golden Vase",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 153,
+    "name": "Harmony Chalice",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 154,
+    "name": "Herring",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 155,
+    "name": "Imbued Air Slate",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 156,
+    "name": "Imbued Earth Slate",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 157,
+    "name": "Imbued Fibers",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 158,
+    "name": "Imbued Fire Slate",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 159,
+    "name": "Imbued Glory",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 160,
+    "name": "Imbued Rift Slate",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 161,
+    "name": "Imbued Shards",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 162,
+    "name": "Imbued Slates",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 163,
+    "name": "Imbued Starfish",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 164,
+    "name": "Imbued Substance",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 165,
+    "name": "Imbued Verdance Slate",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 166,
+    "name": "Imbued Water Slate",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 167,
+    "name": "Iridescent Leather",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 168,
+    "name": "Iron Arrows",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 169,
+    "name": "Iron Bar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 170,
+    "name": "Iron Body",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 171,
+    "name": "Iron Lens",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 172,
+    "name": "Iron Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 173,
+    "name": "Iron Rod",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 174,
+    "name": "Iron Scimitar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 175,
+    "name": "Iron Shield",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 176,
+    "name": "Jade",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 177,
+    "name": "Jade Necklace",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 178,
+    "name": "Karinite Axe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 179,
+    "name": "Karinite Bar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 180,
+    "name": "Karinite Dagger",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 181,
+    "name": "Karinite Lens",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 182,
+    "name": "Karinite Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 183,
+    "name": "Karinite Pickaxe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 184,
+    "name": "Karinite Rod",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 185,
+    "name": "Karinite Scimitar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 186,
+    "name": "Karinite Sword",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 187,
+    "name": "Leather",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 188,
+    "name": "Leather Cape",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 189,
+    "name": "Lobster",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 190,
+    "name": "Logs",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 191,
+    "name": "Lost Hatchet",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 192,
+    "name": "Lost Pick",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 193,
+    "name": "Luminous Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 194,
+    "name": "Lunarwood Logs",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 195,
+    "name": "Mackerel",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 196,
+    "name": "Magic Logs",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 197,
+    "name": "Maple Logs",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 198,
+    "name": "Meadow Cress",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 199,
+    "name": "Meadow Cress Vial (unf)",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 200,
+    "name": "Message In A Bottle",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 201,
+    "name": "Mithril Arrow Tips",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 202,
+    "name": "Mithril Arrows",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 203,
+    "name": "Mithril Axe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 204,
+    "name": "Mithril Bar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 205,
+    "name": "Mithril Body",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 206,
+    "name": "Mithril Boots",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 207,
+    "name": "Mithril Cape",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 208,
+    "name": "Mithril Gloves",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 209,
+    "name": "Mithril Helm",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 210,
+    "name": "Mithril Lens",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 211,
+    "name": "Mithril Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 212,
+    "name": "Mithril Rod",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 213,
+    "name": "Mithril Scimitar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 214,
+    "name": "Mithril Shield",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 215,
+    "name": "Mithril Sword",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 216,
+    "name": "Molten Glass",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 217,
+    "name": "Mushroom",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 218,
+    "name": "Necrosis Axe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 219,
+    "name": "Necrosis Bar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 220,
+    "name": "Necrosis Body",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 221,
+    "name": "Necrosis Boots",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 222,
+    "name": "Necrosis Dagger",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 223,
+    "name": "Necrosis Gloves",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 224,
+    "name": "Necrosis Helm",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 225,
+    "name": "Necrosis Lens",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 226,
+    "name": "Necrosis Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 227,
+    "name": "Necrosis Pickaxe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 228,
+    "name": "Necrosis Rod",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 229,
+    "name": "Necrosis Scimitar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 230,
+    "name": "Necrosis Shield",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 231,
+    "name": "Necrosis Sword",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 232,
+    "name": "Necrotic Bones",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 233,
+    "name": "Necrotic Chalice",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 234,
+    "name": "Oak Logs",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 235,
+    "name": "Old Scroll",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 236,
+    "name": "Opal",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 237,
+    "name": "Opal Necklace",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 238,
+    "name": "Orange Banana",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 239,
+    "name": "Orange Bloobberries",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 240,
+    "name": "Papyrus Fibers",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 241,
+    "name": "Phantom Axe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 242,
+    "name": "Phantom Bar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 243,
+    "name": "Phantom Body",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 244,
+    "name": "Phantom Boots",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 245,
+    "name": "Phantom Dagger",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 246,
+    "name": "Phantom Helm",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 247,
+    "name": "Phantom Lens",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 248,
+    "name": "Phantom Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 249,
+    "name": "Phantom Pickaxe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 250,
+    "name": "Phantom Rod",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 251,
+    "name": "Phantom Scimitar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 252,
+    "name": "Phantom Shield",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 253,
+    "name": "Phantom Sword",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 254,
+    "name": "Pig Skull",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 255,
+    "name": "Pile Of Bones",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 256,
+    "name": "Potato",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 257,
+    "name": "Pumpkin",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 258,
+    "name": "Purple Bloobberries",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 259,
+    "name": "Raw Bear Meat",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 260,
+    "name": "Raw Beef",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 261,
+    "name": "Raw Boar Meat",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 262,
+    "name": "Raw Catfish",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 263,
+    "name": "Raw Chevon",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 264,
+    "name": "Raw Chicken",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 265,
+    "name": "Raw Clownfish",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 266,
+    "name": "Raw Crayfish",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 267,
+    "name": "Raw Herring",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 268,
+    "name": "Raw Lobster",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 269,
+    "name": "Raw Mackerel",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 270,
+    "name": "Raw Pig Meat",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 271,
+    "name": "Raw Salmon",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 272,
+    "name": "Raw Shark",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 273,
+    "name": "Raw Shrimp",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 274,
+    "name": "Raw Stingray",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 275,
+    "name": "Raw Sunfish",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 276,
+    "name": "Raw Trout",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 277,
+    "name": "Raw Wolf Meat",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 278,
+    "name": "Red Bloobberries",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 279,
+    "name": "Red Maple Logs",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 280,
+    "name": "Reverence Chalice",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 281,
+    "name": "Rotten Bones",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 282,
+    "name": "Rotten Chalice",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 283,
+    "name": "Rubra Logs",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 284,
+    "name": "Ruby",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 285,
+    "name": "Ruby Necklace",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 286,
+    "name": "Ruby Ring",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 287,
+    "name": "Rusty Key",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 288,
+    "name": "Sacred Clay Pot",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 289,
+    "name": "Salmon",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 290,
+    "name": "Sanctuary Pot",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 291,
+    "name": "Sand",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 292,
+    "name": "Sandstone",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 293,
+    "name": "Sanguinite Axe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 294,
+    "name": "Sanguinite Bar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 295,
+    "name": "Sanguinite Body",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 296,
+    "name": "Sanguinite Boots",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 297,
+    "name": "Sanguinite Gloves",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 298,
+    "name": "Sanguinite Helm",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 299,
+    "name": "Sanguinite Lens",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 300,
+    "name": "Sanguinite Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 301,
+    "name": "Sanguinite Pickaxe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 302,
+    "name": "Sanguinite Rod",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 303,
+    "name": "Sanguinite Scimitar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 304,
+    "name": "Sanguinite Shield",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 305,
+    "name": "Sapphire",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 306,
+    "name": "Sapphire Necklace",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 307,
+    "name": "Shortbow",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 308,
+    "name": "Silver Bar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 309,
+    "name": "Silver Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 310,
+    "name": "Sinew",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 311,
+    "name": "Sinister Bones",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 312,
+    "name": "Soft Clay",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 313,
+    "name": "Softeye",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 314,
+    "name": "Softeye Flask (unf)",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 315,
+    "name": "Softeye Vial (unf)",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 316,
+    "name": "Spectral Dust",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 317,
+    "name": "Spectral Trophy",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 318,
+    "name": "Staff of Verdance",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 319,
+    "name": "Staff of Windfall",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 320,
+    "name": "Starshade",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 321,
+    "name": "Steel Axe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 322,
+    "name": "Steel Bar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 323,
+    "name": "Steel Body",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 324,
+    "name": "Steel Boots",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 325,
+    "name": "Steel Cape",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 326,
+    "name": "Steel Gloves",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 327,
+    "name": "Steel Helm",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 328,
+    "name": "Steel Lens",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 329,
+    "name": "Steel Pickaxe",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 330,
+    "name": "Steel Rod",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 331,
+    "name": "Steel Scimitar",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 332,
+    "name": "Steel Shield",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 333,
+    "name": "Steel Sword",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 334,
+    "name": "Sticks",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 335,
+    "name": "Stingray",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 336,
+    "name": "Stones",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 337,
+    "name": "String",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 338,
+    "name": "Sunfish",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 339,
+    "name": "Sunsnap",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 340,
+    "name": "Sunsnap Bottle (unf)",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 341,
+    "name": "Sunsnap Vial (unf)",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 342,
+    "name": "Super Botanist Potion",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 343,
+    "name": "Super Swiftness Potion",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 344,
+    "name": "Teak Logs",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 345,
+    "name": "Teak Shortbow U",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 346,
+    "name": "Thornfoot",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 347,
+    "name": "Thornfoot Bottle (unf)",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 348,
+    "name": "Thornfoot Flask (unf)",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 349,
+    "name": "Thornfoot Vial (unf)",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 350,
+    "name": "Timber Potion",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 351,
+    "name": "Tin Ore",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 352,
+    "name": "Topaz",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 353,
+    "name": "Topaz Necklace",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 354,
+    "name": "Toxic Bones",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 355,
+    "name": "Toxic Key",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 356,
+    "name": "Toxic Vessel",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 357,
+    "name": "Trout",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 358,
+    "name": "Twilight Orchidshroom",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 359,
+    "name": "Uncommon Swiftness Potion",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 360,
+    "name": "Uncut Diamond",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 361,
+    "name": "Uncut Emerald",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 362,
+    "name": "Uncut Jade",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 363,
+    "name": "Uncut Opal",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 364,
+    "name": "Uncut Ruby",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 365,
+    "name": "Uncut Sapphire",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 366,
+    "name": "Uncut Topaz",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 367,
+    "name": "Undead Eye",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 368,
+    "name": "Vial",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 369,
+    "name": "Vial Of Water",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 370,
+    "name": "White Bloobberries",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 371,
+    "name": "Willow Logs",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 372,
+    "name": "Wolf Tooth",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 373,
+    "name": "Wool",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 374,
+    "name": "Worm",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 375,
+    "name": "Yellow Bloobberries",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 376,
+    "name": "Yellow Comb",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 377,
+    "name": "Yellow Comb Decanter (unf)",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 378,
+    "name": "Yew Logs",
+    "type": null,
+    "iconPath": null,
+    "wikiOverride": null
+  }
+]

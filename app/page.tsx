@@ -1,65 +1,107 @@
-import Image from "next/image";
+import Link from "next/link";
+import PageHeader from "@/app/(components)/PageHeader";
+import StatGrid from "@/app/(components)/StatGrid";
+import { getSnapshotForCharacter, seedDemoSave } from "@/lib/store";
+import { formatNumber } from "@/lib/snapshot";
 
-export default function Home() {
+export default async function Home() {
+  await seedDemoSave();
+  const demo = await getSnapshotForCharacter("demo");
+
+  const stats = demo
+    ? [
+        { label: "Total worth", value: `$${formatNumber(demo.totalWorth)}` },
+        { label: "Total XP", value: formatNumber(demo.totalExp) },
+        { label: "Total level", value: formatNumber(demo.level) },
+        { label: "Bank items", value: demo.bank.length.toString() },
+      ]
+    : [
+        { label: "Total worth", value: "$—" },
+        { label: "Total XP", value: "—" },
+        { label: "Total level", value: "—" },
+        { label: "Bank items", value: "—" },
+      ];
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <main className="mx-auto flex min-h-screen max-w-6xl flex-col gap-12 px-6 py-12 sm:px-10">
+      <section className="glass rounded-3xl p-10">
+        <PageHeader
+          eyebrow="Bloob Save Viewer"
+          title="Upload your Bloobs save, parse instantly, and explore rich codex pages."
+          description="Securely parse Unity ES3 saves, view totals, bank and inventory, skills, beast mastery, and codex data. Snapshots are cached for deep links and seeded with a demo save."
+          actions={
+            <div className="flex flex-wrap gap-3">
+              <Link
+                className="rounded-full bg-white/90 px-5 py-3 text-sm font-semibold text-slate-900 shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl"
+                href="/upload"
+              >
+                Upload a Save
+              </Link>
+              <Link
+                className="rounded-full border border-white/40 px-5 py-3 text-sm font-semibold text-white/90 transition hover:-translate-y-0.5 hover:border-white hover:text-white"
+                href="/characters/demo"
+              >
+                View Demo Save
+              </Link>
+              <Link
+                className="rounded-full border border-white/20 px-5 py-3 text-sm font-semibold text-white/80 transition hover:-translate-y-0.5 hover:border-white/50 hover:text-white"
+                href="/characters/demo/codex/items"
+              >
+                Browse Codex
+              </Link>
+            </div>
+          }
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+        <div className="mt-6">
+          <StatGrid stats={stats} />
+        </div>
+      </section>
+      <section className="grid gap-4 lg:grid-cols-3">
+        <div className="glass rounded-3xl p-6 lg:col-span-2">
+          <p className="text-xs uppercase tracking-[0.2em] text-sky-200/80">Snapshot cache</p>
+          <h2 className="mt-2 text-2xl font-semibold text-white">SWR + 30d TTL</h2>
+          <p className="mt-2 text-sm text-slate-200/80">
+            Server-side snapshots are reused across character routes, invalidated on uploads or
+            schema bumps. Raw saves never leave the server—pages render from cached slices
+            (inventory, bank, skills, kills, misc).
           </p>
+          <div className="mt-4 grid gap-3 sm:grid-cols-2">
+            <div className="rounded-2xl bg-white/5 p-4">
+              <p className="text-sm font-semibold text-white">Privacy-first</p>
+              <p className="text-sm text-slate-200/80">
+                Signed URLs only, no public buckets, and zero client exposure of the ES3 payload.
+              </p>
+            </div>
+            <div className="rounded-2xl bg-white/5 p-4">
+              <p className="text-sm font-semibold text-white">Ready for ops</p>
+              <p className="text-sm text-slate-200/80">
+                CLI hooks for purge/backfill, telemetry on parser errors, and wiki link health
+                checks.
+              </p>
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="glass rounded-3xl p-6">
+          <p className="text-xs uppercase tracking-[0.2em] text-sky-200/80">Quick links</p>
+          <ul className="mt-4 space-y-3 text-sm text-white/90">
+            <li>
+              <Link className="underline underline-offset-4" href="/characters">
+                Upload history & characters
+              </Link>
+            </li>
+            <li>
+              <Link className="underline underline-offset-4" href="/characters/demo/bank">
+                Explore the demo bank
+              </Link>
+            </li>
+            <li>
+              <Link className="underline underline-offset-4" href="/about">
+                Read about the stack and parser
+              </Link>
+            </li>
+          </ul>
         </div>
-      </main>
-    </div>
+      </section>
+    </main>
   );
 }

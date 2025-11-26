@@ -1,0 +1,260 @@
+[
+  {
+    "id": 1,
+    "name": "Ancient Fighters",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 2,
+    "name": "Aqua Drakes",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 3,
+    "name": "Banana Warrior",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 4,
+    "name": "Black Wolves",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 5,
+    "name": "Bloated Zombie",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 6,
+    "name": "Boars",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 7,
+    "name": "Bone Golems",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 8,
+    "name": "Bony Soldiers",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 9,
+    "name": "Bound Cadavers",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 10,
+    "name": "Carcass Feeders",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 11,
+    "name": "Cave Bats",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 12,
+    "name": "Chickens",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 13,
+    "name": "Corpse Walker",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 14,
+    "name": "Cows",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 15,
+    "name": "Dark Crabs",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 16,
+    "name": "Dismembered Crawlers",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 17,
+    "name": "Dusty Shambler",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 18,
+    "name": "Emerald Viper",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 19,
+    "name": "Ghastly Eyes",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 20,
+    "name": "Goats",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 21,
+    "name": "Goblin Fighter",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 22,
+    "name": "Goblin Mage",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 23,
+    "name": "Goblins",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 24,
+    "name": "Hobgoblin Brawlers",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 25,
+    "name": "Juvenile Entropic Dragons",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 26,
+    "name": "Ossified Slayer",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 27,
+    "name": "Pigs",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 28,
+    "name": "Returned Poisoner",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 29,
+    "name": "Revenants",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 30,
+    "name": "Rotting Archer",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 31,
+    "name": "Skeletal Archers",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 32,
+    "name": "Skeletal Mage",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 33,
+    "name": "Skeletons",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 34,
+    "name": "Toxic Bear",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 35,
+    "name": "Toxic Wolves",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 36,
+    "name": "Undead Roamer",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 37,
+    "name": "Undead Shuffler",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 38,
+    "name": "Unraveling Crawlers",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 39,
+    "name": "Virulent Wight",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 40,
+    "name": "Warped Wyvern",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 41,
+    "name": "Wolves",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 42,
+    "name": "Young Ebon Dragon",
+    "iconPath": null,
+    "wikiOverride": null
+  },
+  {
+    "id": 43,
+    "name": "Zombies",
+    "iconPath": null,
+    "wikiOverride": null
+  }
+]

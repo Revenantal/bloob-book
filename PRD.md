@@ -51,15 +51,15 @@ Build a Next.js 16 web app for "Bloobs Adventure Idle" players to upload Unity E
 - Track parser schema version; bump when breaking changes to output structure occur.
 - Name matching: normalize item names to `snake_case` for lookup against reference data; ensure consistent normalization across seeds and saves.
 - Capture kill counts from save fields `bossKillCounts` and `npcKillCounts` to drive beastiary/codex encountered states.
+- Upload handler stores raw ES3 in a private S3 bucket and parses from the stored object (not from the client payload) so the raw file lives only in S3.
 
 ## Wiki Integration
-- Item detail links: when rendering items (bank/inventory), link item names to the wiki using `{WIKI_BASE_URL}/wiki/{Item_Name_With_Underscores}` (example: `Blaze Potion` -> `https://bloobsadventureidle.wiki.gg/wiki/Blaze_Potion`).
+- Item/NPC detail links: when rendering items (bank/inventory) or NPC cards, link names to the wiki using `{WIKI_BASE_URL}/wiki/{Name_With_Underscores}` (example: `Blaze Potion` -> `https://bloobsadventureidle.wiki.gg/wiki/Blaze_Potion`).
 - Configurable base URL: expose `WIKI_BASE_URL` env with default `https://bloobsadventureidle.wiki.gg/`; link generation should be resilient to missing/invalid env (fallback to no link).
 - Existence check: optionally probe the wiki for a page (e.g., HEAD request) before showing the link; cache positive/negative results (in-memory with TTL) to avoid repeated calls and gracefully fall back to plain text if unknown.
 - Defaults (env-overridable): 200 ms per probe timeout with concurrency limits; cache positives for 1 week and negatives for 24h; if a probe times out or fails, render without a link.
-- NPC wiki: NPC cards link to `{NPC_WIKI_BASE_URL}/wiki/{Npc_Name_With_Underscores}` (example: `Goat` -> `https://bloobs-adventure-idle.fandom.com/wiki/Goat`); default base `https://bloobs-adventure-idle.fandom.com/`.
-- Wiki overrides: support per-entity overrides via optional `wikiOverride` fields on items/NPCs to handle disambiguation (for example, `Chicken` -> `https://bloobs-adventure-idle.fandom.com/wiki/Chicken_(Monster)`); use overrides before constructing default URLs.
-- Env vars: `WIKI_BASE_URL`, `NPC_WIKI_BASE_URL`, `WIKI_PROBE_TIMEOUT_MS`, `WIKI_CACHE_TTL_POS_MS`, `WIKI_CACHE_TTL_NEG_MS` (document in `.env` with comments).
+- Wiki overrides: support per-entity overrides via optional `wikiOverride` fields on items/NPCs to handle disambiguation (for example, `Chicken` -> `https://bloobsadventureidle.wiki.gg/wiki/Chicken_(Monster)`); use overrides before constructing default URLs.
+- Env vars: `WIKI_BASE_URL`, `WIKI_PROBE_TIMEOUT_MS`, `WIKI_CACHE_TTL_POS_MS`, `WIKI_CACHE_TTL_NEG_MS` (document in `.env` with comments).
 
 ## Reference Data & Seeding
 - Keep a single source of truth in-repo (e.g., `data/reference/{items,souls,bosses,npcs}.json`).

@@ -1,0 +1,82 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Item {
+  id           Int      @id @default(autoincrement())
+  slug         String   @unique
+  name         String   @unique
+  type         String?
+  iconPath     String?
+  wikiOverride String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Soul {
+  id        Int      @id @default(autoincrement())
+  slug      String   @unique
+  name      String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Boss {
+  id        Int      @id @default(autoincrement())
+  slug      String   @unique
+  name      String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Npc {
+  id           Int      @id @default(autoincrement())
+  slug         String   @unique
+  name         String   @unique
+  iconPath     String?
+  wikiOverride String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Character {
+  uuid           String     @id
+  lastSnapshotId String?
+  uploads        Upload[]
+  snapshots      Snapshot[] @relation("CharacterSnapshots")
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+}
+
+model Upload {
+  id                    String    @id @default(cuid())
+  characterUuid         String
+  character             Character @relation(fields: [characterUuid], references: [uuid])
+  s3Key                 String
+  originalFilename      String
+  schemaVersionAtUpload Int
+  createdAt             DateTime  @default(now())
+  snapshot              Snapshot?
+}
+
+model Snapshot {
+  id             String     @id @default(cuid())
+  uploadId       String     @unique
+  upload         Upload     @relation(fields: [uploadId], references: [id])
+  characterUuid  String
+  character      Character  @relation("CharacterSnapshots", fields: [characterUuid], references: [uuid])
+  totalWorth     Int?
+  totalExp       Int?
+  level          Int?
+  perSkill       Json?
+  inventory      Json?
+  bank           Json?
+  computedAt     DateTime   @default(now())
+  schemaVersion  Int
+  bossKillCounts Json?
+  npcKillCounts  Json?
+}
